@@ -28,6 +28,7 @@ document.addEventListener("DOMContentLoaded", () => {
             programs: "Program unggulan TK Katolik Santa Maria Pare dirancang untuk mendukung tumbuh kembang anak secara utuh melalui penguatan kemandirian, karakter, kreativitas, iman, dan kesiapan belajar. <b>Program Pisah Asuh</b> menjadi sarana melatih kemandirian, kemampuan bersosialisasi, kepercayaan diri, serta tanggung jawab anak, sementara <b>Program Seni dan Musik</b> melalui angklung, tari, melukis, fashion show, dan paduan suara memberikan ruang bagi anak untuk mengembangkan bakat dan minatnya. Nilai-nilai Katolisitas diwujudkan melalui <b>Program Peduli Kasih</b> yang menanamkan bela rasa, kepedulian, dan semangat saling menolong. Untuk mempersiapkan anak menuju jenjang sekolah dasar, <b>Calistung Asyik</b> dikembangkan khusus bagi kelompok TK B, dilengkapi dengan pembelajaran komputer dan English Day sebagai bekal keterampilan serta wawasan anak dalam menghadapi perkembangan zaman.",
             address: "Jl. Letjend. Sutoyo 78 Pare-Kediri",
             phone: "(0354)397189",
+            whatsapp: "",
             email: "tkksantamariapare@gmail.com",
             website: "",
             // Data Sosmed Baru:
@@ -46,6 +47,7 @@ document.addEventListener("DOMContentLoaded", () => {
             programs: "Program pengembangan bakat non-akademik menjadi bagian dari upaya TK Katolik Yohanes Gabriel Puhsarang dalam mendampingi anak bertumbuh secara utuh. Melalui kegiatan <b>ekstrakurikuler Menari dan Melukis</b> yang dilaksanakan setiap hari Sabtu, anak diberikan ruang untuk mengeksplorasi kreativitas, mengembangkan keterampilan motorik, membangun rasa percaya diri, serta mengekspresikan diri secara positif. Kegiatan ini juga menjadi sarana untuk menumbuhkan apresiasi dan kecintaan terhadap seni serta budaya Nusantara sejak usia dini, sejalan dengan pembelajaran yang kontekstual dan berakar pada kearifan lokal.",
             address: "Jl. Raya Pohsarang No. 157 Semen-Kediri",
             phone: "",
+            whatsapp: "",
             email: "tkkgabrielpuhsarang@gmail.com",
             website: "",
             // Data Sosmed Baru:
@@ -64,6 +66,7 @@ document.addEventListener("DOMContentLoaded", () => {
             programs: "Sebagai bagian dari komitmen mendampingi anak bertumbuh secara utuh, TK Katolik Yohanes Gabriel Puhsarang mengembangkan berbagai program yang memadukan kesiapan belajar, kemandirian, karakter, iman, serta keterampilan motorik. <b>Gerakan Magang Antar Lingkungan (Gemilang)</b> memberikan pengalaman langsung kepada anak untuk mengenal lingkungan Sekolah Dasar sekaligus membangun mental dan kesiapan menghadapi jenjang pendidikan berikutnya. Pembiasaan kemandirian terintegrasi dilakukan dalam aktivitas sehari-hari untuk menumbuhkan disiplin dan tanggung jawab secara alami tanpa paksaan, sementara pendidikan karakter dan iman diwujudkan melalui perayaan hari besar serta kegiatan sosial yang interaktif. Proses pembelajaran juga diperkaya dengan <b>kegiatan berbasis motorik dan kreativitas</b>, seperti finger painting dan permainan roda berputar, sehingga anak dapat belajar melalui pengalaman yang menyenangkan, aktif, dan sesuai dengan tahap perkembangannya.",
             address: "Dusun Sumberbentis - Desa Manyaran-Banyakan Kediri",
             phone: "0813 6323 0271",
+            whatsapp: "",
             email: "Tk.santakatarina@gmail.com",
             website: "",
             // Data Sosmed Baru:
@@ -82,6 +85,7 @@ document.addEventListener("DOMContentLoaded", () => {
             programs: "Sejalan dengan komitmen sekolah dalam mengembangkan peserta didik secara utuh, program pengembangan bakat dan akademik dilaksanakan melalui kegiatan <b>ekstrakurikuler Menari, Menggambar, dan Taekwondo serta Pembinaan MIPA</b>. Kegiatan tersebut memberikan ruang bagi peserta didik untuk mengeksplorasi dan mengembangkan potensi seni, kreativitas, olahraga, serta kemampuan berpikir logis dan ilmiah. Melalui pendampingan yang terarah, peserta didik dibentuk menjadi pribadi yang percaya diri, disiplin, kreatif, tekun, dan mampu mengembangkan bakat maupun kemampuan akademiknya secara optimal.",
             address: "Jl. Raya Puhsarang Desa Puhsarang-Semen-Kediri",
             phone: "",
+            whatsapp: "",
             email: "sdkyohanesgabriel10@gmail.com",
             website: "",
             // Data Sosmed Baru:
@@ -100,6 +104,7 @@ document.addEventListener("DOMContentLoaded", () => {
             programs: "Sejalan dengan komitmen SDK Santa Maria Pare dalam mengembangkan potensi peserta didik secara utuh, sekolah menyediakan berbagai program akademik dan nonakademik yang mendukung pengembangan kemampuan, karakter, dan bakat siswa. Di bidang akademik, <b>Kelas Olimpiade</b> menjadi wadah untuk mengembangkan kemampuan berpikir kritis, logis, dan berprestasi. Sementara itu, <b>kegiatan Basket, Drumband, dan Dance</b> memberikan ruang bagi peserta didik untuk mengembangkan bakat dan kreativitas, sedangkan <b>Outing Class</b>, Puncak Semester melalui proyek kreatif, <b>LDK–Brigif</b>, dan <b>Kemah</b> menjadi sarana pembelajaran kontekstual yang menumbuhkan kemandirian, disiplin, kepemimpinan, kerja sama, serta kepedulian sosial. Melalui rangkaian kegiatan tersebut, sekolah berupaya membentuk peserta didik yang berprestasi, percaya diri, kreatif, tangguh, dan mampu berkembang dalam keberagaman.",
             address: "Jl. Letjen Sutoyo No. 78 Pare Kediri",
             phone: "081217810161",
+            whatsapp: "",
             email: "santamariapare@gmail.com",
             website: "https://www.sdksantamariapare.com",
             // Data Sosmed Baru:
@@ -118,6 +123,7 @@ document.addEventListener("DOMContentLoaded", () => {
             programs: "Sejalan dengan semangat SDK Frateran II dalam menghadirkan pendidikan yang berakar pada nilai kekatolikan, kebangsaan, dan kepedulian sosial, sekolah mengembangkan <b>Pendidikan Karakter Anak dan Seni</b> Karawitan sebagai program unggulan. Pendidikan karakter diwujudkan melalui pembiasaan sikap sopan, santun, disiplin, menghargai orang lain, serta membangun kebiasaan menyapa dengan ramah dan berkomunikasi dengan baik. Sementara itu, <b>Seni Karawitan</b> melalui Paguyuban Frada Laras menjadi wadah untuk mengenalkan dan melestarikan budaya Jawa sekaligus menumbuhkan kreativitas, kerja sama, tanggung jawab, dan rasa percaya diri peserta didik. Kedua program ini menjadi bagian dari upaya sekolah membentuk pribadi yang cerdas, terampil, berbudaya, dan memiliki kepedulian terhadap sesama.",
             address: "Jl. Jaksa Agung Suprapto No. 10 Mojoroto Kediri",
             phone: "08213639707",
+            whatsapp: "",
             email: "sdkfrateran2@gmail.com",
             website: "",
             // Data Sosmed Baru:
@@ -136,6 +142,7 @@ document.addEventListener("DOMContentLoaded", () => {
             programs: "Sejalan dengan visi SMP Katolik Yohannes Gabriel Pare dalam membentuk peserta didik yang beriman, berkarakter, dan berprestasi, sekolah menyediakan berbagai program unggulan untuk mengembangkan potensi akademik, keterampilan, dan kepemimpinan siswa. Pengembangan akademik diperkuat melalui <b>Ekstrakurikuler OSN dan English Club</b>, sementara keterampilan digital dikembangkan melalui <b>Digital Creator</b> yang mencakup <b>Coding</b> dan <b>Canva</b>. Di bidang olahraga, <b>Ekstrakurikuler Bola Basket</b> menjadi wadah pengembangan bakat, disiplin, kerja sama, dan sportivitas yang mendukung kekhasan sekolah sebagai salah satu sekolah dengan tim basket berprestasi di Kabupaten Kediri. Selain itu, <b>Latihan Dasar Kepemimpinan OSIS</b> membentuk siswa agar mampu bertanggung jawab, percaya diri, bekerja sama, dan memiliki jiwa kepemimpinan.",
             address: "Jl. Letjen Sutoyo No. 78 Pare Kediri",
             phone: "(0354) 393701",
+            whatsapp: "",
             email: "smpkyoh.gab78@gmail.com",
             website: "https://smpkyogapare.sch.id",
             // Data Sosmed Baru:
@@ -150,17 +157,18 @@ document.addEventListener("DOMContentLoaded", () => {
             name: "SMA Katolik Santo Augustinus",
             logo: "https://i.ibb.co.com/zhxnwgdG/SMAK-St-Agustinus.jpg",
             images: ["https://i.imgur.com/DTdWWV8.jpeg","https://i.imgur.com/DTdWWV8.jpeg","https://i.imgur.com/DTdWWV8.jpeg"],
-            description: "",
-            programs: "",
+            description: "SMA Katolik Santo Augustinus merupakan lembaga pendidikan yang berdiri sejak tahun 1954 dengan komitmen membentuk generasi yang cerdas, berkarakter, dan berlandaskan nilai-nilai Kristiani. Terinspirasi oleh Santo Augustinus dari Hippo yang dikenal karena kegigihannya dalam mencari kebenaran, sekolah mengembangkan pendidikan yang menyeimbangkan pencapaian akademik dengan pembentukan moral dan spiritual. Dalam pelaksanaannya, sekolah memadukan kurikulum nasional dengan berbagai program unggulan yang mendukung pengembangan potensi peserta didik di bidang sains, humaniora, teknologi, serta berbagai kegiatan nonakademik.<br/><br/>Didukung oleh tenaga pendidik yang profesional dan berdedikasi serta fasilitas pembelajaran yang memadai, SMA Katolik Santo Augustinus menyediakan berbagai wadah pengembangan bakat, kepemimpinan, dan karakter. Melalui perpaduan pendidikan akademik, penguatan spiritualitas, dan pengembangan keterampilan, sekolah berkomitmen menghasilkan lulusan yang kompeten, mandiri, memiliki integritas moral, serta siap menghadapi tantangan dan persaingan di tingkat global.",
+            programs: "Dalam mendukung pengembangan potensi peserta didik secara menyeluruh, SMA Katolik Santo Augustinus menghadirkan berbagai program unggulan yang memadukan penguatan iman, pembentukan karakter, pengembangan akademik, serta bakat dan minat. Penguatan nilai-nilai Kristiani dan spiritualitas Augustinian diwujudkan melalui kegiatan rekoleksi, retret, perayaan Ekaristi, dan aksi sosial untuk membentuk pribadi yang beriman, berintegritas, dan memiliki semangat pelayanan. Selain itu, sekolah menyelenggarakan Latihan Dasar Kepemimpinan (LDK) untuk mengembangkan kedisiplinan, tanggung jawab, dan jiwa kepemimpinan, serta menjalin kolaborasi dengan Ganesha Operation (GO) dalam memberikan pendampingan akademik dan persiapan memasuki perguruan tinggi. Pengembangan potensi nonakademik juga difasilitasi melalui ekstrakurikuler Basket dan Dance sebagai wadah untuk mengasah keterampilan, kreativitas, kedisiplinan, serta meraih prestasi. Melalui berbagai program tersebut, sekolah berkomitmen membentuk generasi yang unggul, berkarakter, dan siap menghadapi masa depan.",
             address: "Jl. Veteran No. 3 Kediri",
-            phone: "",
-            email: "",
+            phone: "(0354) 771564",
+            whatsapp: "6282221755937",
+            email: "smakkediri54@gmail.com",
             website: "",
             // Data Sosmed Baru:
-            instagram: "",
+            instagram: "https://www.instagram.com/smakaugustinus.kdr",
             facebook: "",
             youtube: "",
-            maps: ""
+            maps: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3129.297990485949!2d112.0016667!3d-7.811252899999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7857204769d257%3A0xd95963b5b1462f65!2sSMA%20Katolik%20Santo%20Augustinus!5e1!3m2!1sid!2sid!4v1796013973207!5m2!1sid!2sid"
         }
     ];
 

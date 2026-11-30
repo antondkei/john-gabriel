@@ -24,17 +24,18 @@ document.addEventListener("DOMContentLoaded", () => {
             name: "KB Kasih Ngantru Trenggalek",
             logo: "https://i.ibb.co.com/tPwrpH9s/PAUD-Kasih.jpg",
             images: ["https://i.imgur.com/DTdWWV8.jpeg","https://i.imgur.com/DTdWWV8.jpeg","https://i.imgur.com/DTdWWV8.jpeg"],
-            description: "",
-            programs: "",
+            description: "KB-TK Kasih Ngantru merupakan lembaga pendidikan anak usia dini yang berdiri pada 19 Juli 2009 dan diresmikan oleh Romo Harjo. Berlokasi di Jalan Yos Sudarso No. 02, Ngantru, Trenggalek, KB-TK Kasih Ngantru berada di bawah naungan St. John Gabriel Foundation. Sejak awal berdirinya, sekolah berkomitmen menghadirkan pendidikan yang tidak hanya mengembangkan kemampuan anak, tetapi juga membentuk karakter dan menanamkan nilai-nilai kemanusiaan. Komitmen tersebut tercermin dalam semboyan “Deus Est Caritas” (Tuhan adalah Kasih) yang menjadi landasan dalam seluruh penyelenggaraan pendidikan.<br/><br/>Dalam proses pembelajaran, KB-TK Kasih Ngantru menerapkan prinsip Educare, yaitu menumbuhkan dan mengembangkan nilai-nilai kemanusiaan yang telah ada dalam diri setiap anak. Nilai-nilai universal seperti kebenaran, kebajikan, kedamaian, cinta kasih, dan tanpa kekerasan ditanamkan melalui pembiasaan serta keteladanan dalam kehidupan sehari-hari. Sekolah percaya bahwa pendidikan tidak hanya bertujuan membekali anak untuk memenuhi kebutuhan hidupnya, tetapi juga mempersiapkan mereka menjadi pribadi yang penuh kasih, peduli terhadap sesama dan lingkungan, serta mampu memberikan pelayanan bagi masyarakat dengan senantiasa mengandalkan Tuhan.",
+            programs: "Dalam mendukung pengembangan potensi dan keterampilan anak sejak dini, KB-TK Kasih Ngantru menghadirkan program English Class dan ekstrakurikuler Renang. English Class dirancang untuk mengenalkan bahasa Inggris melalui kegiatan yang menyenangkan dan sesuai dengan tahap perkembangan anak, sehingga menumbuhkan keberanian serta kemampuan berkomunikasi. Sementara itu, kegiatan Renang menjadi sarana untuk mengembangkan kemampuan motorik, kebugaran jasmani, keberanian, dan kemandirian anak. Kedua program ini melengkapi pembelajaran dalam membentuk anak yang sehat, percaya diri, aktif, dan siap berkembang secara optimal.",
             address: "Jl. Yos Sudarso No. 2 Ngantru Trenggalek",
-            phone: "",
-            email: "",
+            phone: "0895621098794",
+            whatsapp: "",
+            email: "paudkasih.tk@gmail.com",
             website: "",
             // Data Sosmed Baru:
             instagram: "",
             facebook: "",
             youtube: "",
-            maps: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.0402438478272!2d112.34070647380156!3d-7.5705916747741115!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e786c8785b64461%3A0xb61bec8215d0e45e!2sWijana%20Mojoagung!5e0!3m2!1sid!2sid!4v1784784577209!5m2!1sid!2sid"
+            maps: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12509.83841047517!2d111.69018925541991!3d-8.052903799999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7905ce5ccc4ced%3A0x551c1701110849e!2sPAUD%20KASIH!5e1!3m2!1sid!2sid!4v1796015062076!5m2!1sid!2sid"
         },
         {
             id: 2,
@@ -42,17 +43,18 @@ document.addEventListener("DOMContentLoaded", () => {
             name: "KB St. Paulus Sidodadi",
             logo: "https://i.ibb.co.com/vCk4Xbrm/KB-St-Paulus.jpg",
             images: ["https://i.imgur.com/DTdWWV8.jpeg","https://i.imgur.com/DTdWWV8.jpeg","https://i.imgur.com/DTdWWV8.jpeg"],
-            description: "",
-            programs: "",
+            description: "KB-TK Santo Paulus Sidodadi merupakan lembaga pendidikan anak usia dini yang berlokasi di Jalan Gereja RT 04/RW 01, Desa Sidodadi, Kecamatan Garum, Kabupaten Blitar. Sekolah ini mulai berdiri pada 9 Oktober 1986 dan memperoleh pengesahan pada 17 Juni 1997. Pendirian sekolah diprakarsai oleh umat Stasi Santo Paulus Slorok bersama perangkat Desa Sidodadi, dengan dukungan swadaya masyarakat dan para donatur, di bawah naungan St. John Gabriel Foundation Perwakilan Blitar. Kehadirannya merupakan wujud perluasan pelayanan pendidikan bagi anak usia dini sekaligus upaya menumbuhkan iman Katolik dan mempersiapkan anak untuk melanjutkan pendidikan ke SDK Santo Yosafat (SDK YOGA) Slorok.<br/><br/>Berada di lingkungan pedesaan yang dikelilingi permukiman, persawahan, dan berdekatan dengan gereja, KB-TK Santo Paulus Sidodadi memiliki potensi lingkungan yang kaya sebagai sumber belajar. Keberagaman latar belakang keluarga, budaya, dan pekerjaan orang tua menjadi bagian dari kekhasan sekolah dalam membangun sikap toleransi dan kepedulian sosial. Lingkungan persawahan juga dimanfaatkan untuk mengenalkan anak pada alam, kreativitas, dan jiwa kewirausahaan sejak dini, sementara keberadaan gereja mendukung penguatan nilai-nilai keagamaan. Melalui dukungan tenaga pendidik dan kependidikan yang sesuai dengan kualifikasi tugasnya, sekolah berkomitmen menghadirkan pembelajaran yang ramah anak, menyenangkan, dan mengembangkan seluruh potensi anak, baik dalam aspek agama dan budi pekerti, jati diri, maupun dasar-dasar literasi, numerasi, sains, teknologi, rekayasa, dan seni.",
+            programs: "Dalam mendukung perkembangan iman, pengetahuan, dan kreativitas anak, KB-TK Santo Paulus Sidodadi menyelenggarakan berbagai kegiatan pembelajaran dan pengembangan diri. Melalui kegiatan Katolisitas, anak-anak diajak untuk mengenal dan menghayati nilai-nilai iman Katolik dalam kehidupan sehari-hari. Kegiatan Outing Class Puncak Tema memberikan pengalaman belajar secara langsung melalui pengamatan dan eksplorasi lingkungan, sehingga pembelajaran menjadi lebih bermakna dan menyenangkan. Selain itu, sekolah juga menyediakan kegiatan ekstrakurikuler menggambar, seni tari, dan seni suara sebagai wadah bagi anak untuk mengembangkan kreativitas, keberanian berekspresi, serta bakat dan minat sejak dini.",
             address: "Jl. Gereja RT.04/RW.01 Sidodadi Garum Blitar",
-            phone: "",
-            email: "",
+            phone: "081615464880",
+            whatsapp: "6281615464880",
+            email: "tksantopaulus86@gmail.com",
             website: "",
             // Data Sosmed Baru:
             instagram: "",
             facebook: "",
             youtube: "",
-            maps: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.0402438478272!2d112.34070647380156!3d-7.5705916747741115!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e786c8785b64461%3A0xb61bec8215d0e45e!2sWijana%20Mojoagung!5e0!3m2!1sid!2sid!4v1784784577209!5m2!1sid!2sid"
+            maps: "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3127.5443556290215!2d112.2392673!3d-8.0419219!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7892b2be3632fd%3A0x519544074304540e!2sTK%20KATOLIK%20SANTO%20PAULUS!5e1!3m2!1sid!2sid!4v1796016309346!5m2!1sid!2sid"
         },
         {
             id: 3,
@@ -64,6 +66,7 @@ document.addEventListener("DOMContentLoaded", () => {
             programs: "",
             address: "Jl. Cepaka No. 08 Sukorejo-Blitar",
             phone: "",
+            whatsapp: "",
             email: "",
             website: "",
             // Data Sosmed Baru:
@@ -82,6 +85,7 @@ document.addEventListener("DOMContentLoaded", () => {
             programs: "",
             address: "Jl. Cepaka No. 08 Sukorejo-Blitar",
             phone: "",
+            whatsapp: "",
             email: "",
             website: "",
             // Data Sosmed Baru:
@@ -94,37 +98,39 @@ document.addEventListener("DOMContentLoaded", () => {
             id: 5,
             level: "TK",
             name: "TK Kasih Ngantru Trenggalek",
-            logo: "",
+            logo: "https://i.ibb.co.com/tPwrpH9s/PAUD-Kasih.jpg",
             images: ["https://i.imgur.com/DTdWWV8.jpeg","https://i.imgur.com/DTdWWV8.jpeg","https://i.imgur.com/DTdWWV8.jpeg"],
-            description: "",
-            programs: "",
+            description: "KB-TK Kasih Ngantru merupakan lembaga pendidikan anak usia dini yang berdiri pada 19 Juli 2009 dan diresmikan oleh Romo Harjo. Berlokasi di Jalan Yos Sudarso No. 02, Ngantru, Trenggalek, KB-TK Kasih Ngantru berada di bawah naungan St. John Gabriel Foundation. Sejak awal berdirinya, sekolah berkomitmen menghadirkan pendidikan yang tidak hanya mengembangkan kemampuan anak, tetapi juga membentuk karakter dan menanamkan nilai-nilai kemanusiaan. Komitmen tersebut tercermin dalam semboyan “Deus Est Caritas” (Tuhan adalah Kasih) yang menjadi landasan dalam seluruh penyelenggaraan pendidikan.<br/><br/>Dalam proses pembelajaran, KB-TK Kasih Ngantru menerapkan prinsip Educare, yaitu menumbuhkan dan mengembangkan nilai-nilai kemanusiaan yang telah ada dalam diri setiap anak. Nilai-nilai universal seperti kebenaran, kebajikan, kedamaian, cinta kasih, dan tanpa kekerasan ditanamkan melalui pembiasaan serta keteladanan dalam kehidupan sehari-hari. Sekolah percaya bahwa pendidikan tidak hanya bertujuan membekali anak untuk memenuhi kebutuhan hidupnya, tetapi juga mempersiapkan mereka menjadi pribadi yang penuh kasih, peduli terhadap sesama dan lingkungan, serta mampu memberikan pelayanan bagi masyarakat dengan senantiasa mengandalkan Tuhan.",
+            programs: "Dalam mendukung pengembangan potensi dan keterampilan anak sejak dini, KB-TK Kasih Ngantru menghadirkan program English Class dan ekstrakurikuler Renang. English Class dirancang untuk mengenalkan bahasa Inggris melalui kegiatan yang menyenangkan dan sesuai dengan tahap perkembangan anak, sehingga menumbuhkan keberanian serta kemampuan berkomunikasi. Sementara itu, kegiatan Renang menjadi sarana untuk mengembangkan kemampuan motorik, kebugaran jasmani, keberanian, dan kemandirian anak. Kedua program ini melengkapi pembelajaran dalam membentuk anak yang sehat, percaya diri, aktif, dan siap berkembang secara optimal.",
             address: "Jl. Yos Sudarso No. 2 Ngantru Trenggalek",
-            phone: "",
-            email: "",
+            phone: "0895621098794",
+            whatsapp: "",
+            email: "paudkasih.tk@gmail.com",
             website: "",
             // Data Sosmed Baru:
             instagram: "",
             facebook: "",
             youtube: "",
-            maps: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.0402438478272!2d112.34070647380156!3d-7.5705916747741115!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e786c8785b64461%3A0xb61bec8215d0e45e!2sWijana%20Mojoagung!5e0!3m2!1sid!2sid!4v1784784577209!5m2!1sid!2sid"
+            maps: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12509.83841047517!2d111.69018925541991!3d-8.052903799999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7905ce5ccc4ced%3A0x551c1701110849e!2sPAUD%20KASIH!5e1!3m2!1sid!2sid!4v1796015062076!5m2!1sid!2sid"
         },
         {
             id: 6,
             level: "TK",
             name: "TK St. Paulus Sidodadi",
-            logo: "",
+            logo: "https://i.ibb.co.com/vCk4Xbrm/KB-St-Paulus.jpg",
             images: ["https://i.imgur.com/DTdWWV8.jpeg","https://i.imgur.com/DTdWWV8.jpeg","https://i.imgur.com/DTdWWV8.jpeg"],
-            description: "",
-            programs: "",
+            description: "KB-TK Santo Paulus Sidodadi merupakan lembaga pendidikan anak usia dini yang berlokasi di Jalan Gereja RT 04/RW 01, Desa Sidodadi, Kecamatan Garum, Kabupaten Blitar. Sekolah ini mulai berdiri pada 9 Oktober 1986 dan memperoleh pengesahan pada 17 Juni 1997. Pendirian sekolah diprakarsai oleh umat Stasi Santo Paulus Slorok bersama perangkat Desa Sidodadi, dengan dukungan swadaya masyarakat dan para donatur, di bawah naungan St. John Gabriel Foundation Perwakilan Blitar. Kehadirannya merupakan wujud perluasan pelayanan pendidikan bagi anak usia dini sekaligus upaya menumbuhkan iman Katolik dan mempersiapkan anak untuk melanjutkan pendidikan ke SDK Santo Yosafat (SDK YOGA) Slorok.<br/><br/>Berada di lingkungan pedesaan yang dikelilingi permukiman, persawahan, dan berdekatan dengan gereja, KB-TK Santo Paulus Sidodadi memiliki potensi lingkungan yang kaya sebagai sumber belajar. Keberagaman latar belakang keluarga, budaya, dan pekerjaan orang tua menjadi bagian dari kekhasan sekolah dalam membangun sikap toleransi dan kepedulian sosial. Lingkungan persawahan juga dimanfaatkan untuk mengenalkan anak pada alam, kreativitas, dan jiwa kewirausahaan sejak dini, sementara keberadaan gereja mendukung penguatan nilai-nilai keagamaan. Melalui dukungan tenaga pendidik dan kependidikan yang sesuai dengan kualifikasi tugasnya, sekolah berkomitmen menghadirkan pembelajaran yang ramah anak, menyenangkan, dan mengembangkan seluruh potensi anak, baik dalam aspek agama dan budi pekerti, jati diri, maupun dasar-dasar literasi, numerasi, sains, teknologi, rekayasa, dan seni.",
+            programs: "Dalam mendukung perkembangan iman, pengetahuan, dan kreativitas anak, KB-TK Santo Paulus Sidodadi menyelenggarakan berbagai kegiatan pembelajaran dan pengembangan diri. Melalui kegiatan Katolisitas, anak-anak diajak untuk mengenal dan menghayati nilai-nilai iman Katolik dalam kehidupan sehari-hari. Kegiatan Outing Class Puncak Tema memberikan pengalaman belajar secara langsung melalui pengamatan dan eksplorasi lingkungan, sehingga pembelajaran menjadi lebih bermakna dan menyenangkan. Selain itu, sekolah juga menyediakan kegiatan ekstrakurikuler menggambar, seni tari, dan seni suara sebagai wadah bagi anak untuk mengembangkan kreativitas, keberanian berekspresi, serta bakat dan minat sejak dini.",
             address: "Jl. Gereja RT.04/RW.01 Sidodadi Garum Blitar",
-            phone: "",
-            email: "",
+            phone: "081615464880",
+            whatsapp: "6281615464880",
+            email: "tksantopaulus86@gmail.com",
             website: "",
             // Data Sosmed Baru:
             instagram: "",
             facebook: "",
             youtube: "",
-            maps: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.0402438478272!2d112.34070647380156!3d-7.5705916747741115!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e786c8785b64461%3A0xb61bec8215d0e45e!2sWijana%20Mojoagung!5e0!3m2!1sid!2sid!4v1784784577209!5m2!1sid!2sid"
+            maps: "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3127.5443556290215!2d112.2392673!3d-8.0419219!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7892b2be3632fd%3A0x519544074304540e!2sTK%20KATOLIK%20SANTO%20PAULUS!5e1!3m2!1sid!2sid!4v1796016309346!5m2!1sid!2sid"
         },
         {
             id: 7,
@@ -136,6 +142,7 @@ document.addEventListener("DOMContentLoaded", () => {
             programs: "Sejalan dengan kekhasan TK Santa Maria Wlingi dalam menghadirkan pendidikan yang berlandaskan kasih, menyenangkan, dan berpusat pada anak, berbagai program dikembangkan untuk mendukung pertumbuhan anak secara utuh. Character Building dan Bina Iman Anak menanamkan nilai iman, kemandirian, tanggung jawab, kepedulian, serta sikap saling menghargai melalui pembiasaan yang sesuai dengan dunia anak. Fun Gym mendukung perkembangan motorik dan kebugaran, sementara Fun English Time mengenalkan kemampuan berbahasa Inggris melalui kegiatan yang menyenangkan. Outing Class memberikan pengalaman belajar secara langsung di lingkungan sekitar sehingga anak dapat bereksplorasi, berinteraksi, dan membangun kepercayaan diri. Melalui rangkaian program tersebut, anak didampingi untuk tumbuh menjadi pribadi yang aktif, mandiri, kreatif, beriman, dan peduli terhadap sesama.",
             address: "Jl. Mastrip No. 09 Wlingi Blitar",
             phone: "0342-694425",
+            whatsapp: "",
             email: "tkksantamaria.wlingi01@gmail.com",
             website: "",
             // Data Sosmed Baru:
@@ -150,17 +157,18 @@ document.addEventListener("DOMContentLoaded", () => {
             name: "TK Pancasila Blitar",
             logo: "https://i.ibb.co.com/C34nv6VW/TK-Pancasila.jpg",
             images: ["https://i.imgur.com/DTdWWV8.jpeg","https://i.imgur.com/DTdWWV8.jpeg","https://i.imgur.com/DTdWWV8.jpeg"],
-            description: "",
-            programs: "",
+            description: "TK Pancasila merupakan lembaga pendidikan anak usia dini yang berlokasi di Kelurahan Gedog, Kecamatan Sananwetan, Kota Blitar, Jawa Timur. Berdiri pada 25 Februari 1965 berdasarkan SK Pendidikan Nomor 154, TK Pancasila hadir sebagai wujud kepedulian terhadap penyelenggaraan pendidikan anak usia dini serta upaya meletakkan dasar bagi perkembangan anak secara optimal. Sejak awal berdirinya, sekolah telah menjadi bagian dari kehidupan masyarakat Kelurahan Gedog dan sekitarnya, dengan terus berupaya memberikan layanan pendidikan yang sesuai dengan kebutuhan dan tahap perkembangan anak.<br/><br/>Dengan perjalanan sejarah yang panjang, TK Pancasila terus berkomitmen meningkatkan kualitas pembelajaran melalui kerja sama antara kepala sekolah, guru, tenaga kependidikan, orang tua, yayasan, dan masyarakat. Sekolah berupaya menciptakan lingkungan belajar yang aman, nyaman, dan menyenangkan, serta memberikan kesempatan kepada setiap anak untuk berkembang sesuai potensi dan minatnya. Sambil menjaga nilai-nilai baik yang telah diwariskan, TK Pancasila juga terus melakukan inovasi agar mampu menghadirkan pendidikan yang relevan bagi generasi masa kini dan masa depan.",
+            programs: "Kegiatan ekstrakurikuler Menari di TK Pancasila bertujuan mengembangkan kemampuan motorik kasar, kreativitas, rasa percaya diri, kedisiplinan, dan kerja sama anak, sekaligus memperkenalkan seni dan budaya sejak dini. Kegiatan ini dilaksanakan satu kali setiap dua minggu melalui rangkaian aktivitas yang menyenangkan, mulai dari pemanasan, pengenalan gerak dasar tari, latihan gerakan secara bertahap, hingga praktik menari secara berkelompok. Anak-anak juga diberikan kesempatan untuk menampilkan hasil latihan dalam berbagai kegiatan sekolah sebagai sarana melatih keberanian, mengekspresikan diri, dan mengapresiasi seni budaya.",
             address: "Jl. Karya Barat No. 03 Sananwetan-Blitar",
-            phone: "",
-            email: "",
+            phone: "085648716809",
+            whatsapp: "6285648716809",
+            email: "tkpancasila127@gmail.com",
             website: "",
             // Data Sosmed Baru:
             instagram: "",
             facebook: "",
             youtube: "",
-            maps: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.0402438478272!2d112.34070647380156!3d-7.5705916747741115!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e786c8785b64461%3A0xb61bec8215d0e45e!2sWijana%20Mojoagung!5e0!3m2!1sid!2sid!4v1784784577209!5m2!1sid!2sid"
+            maps: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3127.2193093933734!2d112.18653560000001!3d-8.0839593!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e78ec5ecbbac683%3A0x962787f5e881f387!2sTK%20Katolik%20Pancasila%20Gedog!5e1!3m2!1sid!2sid!4v1796017096452!5m2!1sid!2sid"
         },
         {
             id: 9,
@@ -172,6 +180,7 @@ document.addEventListener("DOMContentLoaded", () => {
             programs: "",
             address: "Jl. Gereja No. 05 Slorok-Garum Blitar",
             phone: "",
+            whatsapp: "",
             email: "",
             website: "",
             // Data Sosmed Baru:
@@ -190,6 +199,7 @@ document.addEventListener("DOMContentLoaded", () => {
             programs: "",
             address: "Jl. Cempaka No. 8 Sukorejo Blitar",
             phone: "",
+            whatsapp: "",
             email: "",
             website: "",
             // Data Sosmed Baru:
@@ -208,6 +218,7 @@ document.addEventListener("DOMContentLoaded", () => {
             programs: "",
             address: "Jl. Raya No. 182 A Kesamben-Blitar",
             phone: "",
+            whatsapp: "",
             email: "",
             website: "",
             // Data Sosmed Baru:
@@ -226,6 +237,7 @@ document.addEventListener("DOMContentLoaded", () => {
             programs: "",
             address: "Jl. Raya No.150 Mojorejo-Wates-Blitar",
             phone: "",
+            whatsapp: "",
             email: "",
             website: "",
             // Data Sosmed Baru:
@@ -244,6 +256,7 @@ document.addEventListener("DOMContentLoaded", () => {
             programs: "",
             address: "Jl. Cempaka No. 6 Sukorejo Blitar",
             phone: "",
+            whatsapp: "",
             email: "",
             website: "",
             // Data Sosmed Baru:
@@ -262,6 +275,7 @@ document.addEventListener("DOMContentLoaded", () => {
             programs: "",
             address: "Jl. Diponegoro No.38 Sananwetan Kota Blitar",
             phone: "",
+            whatsapp: "",
             email: "",
             website: "",
             // Data Sosmed Baru:
@@ -280,6 +294,7 @@ document.addEventListener("DOMContentLoaded", () => {
             programs: "",
             address: "Jl. Diponegoro No. 32 Sananwetan Blitar",
             phone: "",
+            whatsapp: "",
             email: "",
             website: "",
             // Data Sosmed Baru:
@@ -298,6 +313,7 @@ document.addEventListener("DOMContentLoaded", () => {
             programs: "",
             address: "Jl. Dr. Wahidin Sudiro Husodo No. 83 Kedungwaru Tulungagung",
             phone: "",
+            whatsapp: "",
             email: "",
             website: "",
             // Data Sosmed Baru:
@@ -316,6 +332,7 @@ document.addEventListener("DOMContentLoaded", () => {
             programs: "",
             address: "Jl. Merdeka Timur No. 4 - 6 Garum Blitar",
             phone: "",
+            whatsapp: "",
             email: "",
             website: "",
             // Data Sosmed Baru:
@@ -396,18 +413,17 @@ document.addEventListener("DOMContentLoaded", () => {
     let currentSlide = 0;
     
     // Fungsi Render Konten Sekolah
-    function renderSchool(id) {
+function renderSchool(id) {
         const school = schools.find(item => item.id == id);
         if (!school) return;
 
-        currentSlide = 0; // Reset slide ke gambar pertama setiap ganti sekolah
-
+        currentSlide = 0; 
         const hasSocialMedia = school.instagram || school.facebook || school.youtube;
 
         // --- SCRIPT BARU UNTUK SLIDER ---
+        // (Biarkan script slider sama seperti kode asli Anda)
         let sliderHTML = "";
         if (school.images && school.images.length > 0) {
-            // Tambahkan atribut onload pada tag img
             const imagesHTML = school.images.map((img, index) => `
                 <img 
                     src="${img}" 
@@ -416,7 +432,6 @@ document.addEventListener("DOMContentLoaded", () => {
                 >
             `).join('');
 
-            // Tambahkan class 'skeleton' pada div slider-container
             sliderHTML = `
                 <div class="slider-container skeleton">
                     <div class="slides-wrapper">
@@ -429,7 +444,13 @@ document.addEventListener("DOMContentLoaded", () => {
                 </div>
             `;
         }
-        // --------------------------------
+
+        // ==========================================
+        // TEMPLATE PESAN SPMB & LINK WHATSAPP
+        // ==========================================
+        const waNumber = school.whatsapp || "6280000000000"; // Fallback jika nomor WA belum diisi
+        const waTemplateMessage = encodeURIComponent(`Halo Admin ${school.name}, saya ingin menanyakan informasi mengenai pendaftaran siswa baru (SPMB). Apakah ada brosur atau informasi persyaratannya? Terima kasih.`);
+        const waLink = `https://wa.me/${waNumber}?text=${waTemplateMessage}`;
 
         content.innerHTML = `
             <article class="school-card">
@@ -445,11 +466,20 @@ document.addEventListener("DOMContentLoaded", () => {
                             <h2>${school.name}</h2>
                         </div>
                     </div>
+                    
+                    <!-- TOMBOL HIGHLIGHT SPMB -->
+                    <a href="${waLink}" target="_blank" rel="noopener noreferrer" class="btn-highlight wa-btn" title="Tanya Informasi SPMB">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-whatsapp" viewBox="0 0 16 16">
+                        <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/>
+                        </svg>
+                        TANYA INFO SPMB
+                    </a>
                 </div>
 
-                <!-- MASUKKAN SLIDER DISINI MENGGANTIKAN <figure> -->
+                <!-- MASUKKAN SLIDER DISINI -->
                 ${sliderHTML}
 
+                <!-- Sisa kode description, program, map sama seperti sebelumnya... -->
                 <div class="school-description">
                     <p>${school.description}</p>
                 </div>
@@ -507,33 +537,42 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     function changeSchool(id) {
-        const currentActive = navigation.querySelector("button.active");
-        if (currentActive && Number(currentActive.dataset.id) === id) return;
+            const currentActive = navigation.querySelector("button.active");
+            if (currentActive && Number(currentActive.dataset.id) === id) return;
 
-        activateButton(id);
+            activateButton(id);
 
-        // Tambahkan baris ini untuk autoscroll ke bagian atas dari konten
-        content.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            // --- PERBAIKAN SCROLL DENGAN OFFSET ---
+            // Hitung jarak elemen dari atas layar, dikurangi jarak navbar (misal 110px)
+            const headerOffset = 110; // Sesuaikan angka ini dengan tinggi navbar website Anda
+            const elementPosition = content.getBoundingClientRect().top;
+            const offsetPosition = elementPosition + window.scrollY - headerOffset;
 
-        content.animate([
-            { opacity: 1, transform: "translateY(0)" },
-            { opacity: 0, transform: "translateY(15px)" }
-        ], {
-            duration: 200,
-            fill: "forwards",
-            easing: "ease-in"
-        }).onfinish = () => {
-            renderSchool(id);
-            content.animate([
-                { opacity: 0, transform: "translateY(15px)" },
-                { opacity: 1, transform: "translateY(0)" }
-            ], {
-                duration: 400,
-                fill: "forwards",
-                easing: "cubic-bezier(.22, 1, .36, 1)"
+            window.scrollTo({
+                top: offsetPosition,
+                behavior: "smooth"
             });
-        };
-    }
+            // --------------------------------------
+
+            content.animate([
+                { opacity: 1, transform: "translateY(0)" },
+                { opacity: 0, transform: "translateY(15px)" }
+            ], {
+                duration: 200,
+                fill: "forwards",
+                easing: "ease-in"
+            }).onfinish = () => {
+                renderSchool(id);
+                content.animate([
+                    { opacity: 0, transform: "translateY(15px)" },
+                    { opacity: 1, transform: "translateY(0)" }
+                ], {
+                    duration: 400,
+                    fill: "forwards",
+                    easing: "cubic-bezier(.22, 1, .36, 1)"
+                });
+            };
+        }
 
     navigation.addEventListener("click", (e) => {
         const button = e.target.closest("button");
